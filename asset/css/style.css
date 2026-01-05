@@ -1,0 +1,417 @@
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  padding-top: 80px;
+  font-family: "Montserrat-Regular", sans-serif;
+  background: url(../img/background.jpg);
+  overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+section {
+  min-height: 100vh;
+  scroll-margin-top: 140px;
+}
+
+/* Fonts */
+@font-face {
+  font-family: "Cigoradas";
+  src: url(../fonts/Spicy-Pizza.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Montserrat-Bold";
+  src: url(../fonts/Montserrat-Bold.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Montserrat-Medium";
+  src: url(../fonts/Montserrat-Medium.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Montserrat-Regular";
+  src: url(../fonts/Montserrat-Regular.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Montserrat-SemiBold";
+  src: url(../fonts/Montserrat-SemiBold.woff2) format("woff2");
+}
+/* Akhir Fonts */
+
+/* Navbar */
+nav {
+  background-color: #e53e2c;
+}
+
+nav ul {
+  font-size: 16px;
+  font-family: "Montserrat-SemiBold", sans-serif;
+}
+
+.nav-link, button.navbar-toggler {
+  color: #ededed;
+}
+
+.nav-link:hover {
+  color: #ffb15f;
+}
+/* Akhir Navbar */
+
+/* Beranda */
+.section-beranda {
+  margin-top: -70px;
+  min-height: 100vh;
+  padding: 100px 0;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-family: "Cigoradas", sans-serif;
+  font-size: 8vw;
+  line-height: 1.1;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.hero-title .cigor {
+  color: #f1c691;
+}
+.hero-title .a {
+  color: #ffb15f;
+}
+.hero-title .das {
+  color: #e53e2c;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 10rem);
+  text-shadow: 2px 1px 0 rgba(0, 0, 0, 0.7);
+}
+
+.sub-headline {
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 2.5rem;
+  color: #e53e2c;
+  max-width: 500px;
+}
+
+.keterangan {
+  font-family: "Montserrat-Medium", sans-serif;
+  font-size: 1.6rem;
+  color: #e53e2c;
+  max-width: 550px;
+}
+
+.btn-cigoradas {
+  background-color: #e53e2c;
+  color: #ededed;
+  letter-spacing: 1.5px;
+  font-size: 1.5rem;
+  font-family: "Montserrat-Medium", sans-serif;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.btn-cigoradas:hover {
+  background-color: #c43224;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.hero-img-box img {
+  max-width: 450px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  box-shadow: 20px 20px 0 #e53e2c;
+}
+/* Akhir Beranda */
+
+/* Tentang */
+.tentang-kiri {
+  min-height: 400px;
+  background-color: #ededed;
+  border-radius: 24px 0 0 24px;
+}
+
+.tentang-kiri img {
+  max-width: 80%;
+  height: auto;
+}
+
+.tentang-kanan {
+  background-color: #e53e2c;
+  border-radius: 0 24px 24px 0;
+}
+
+.tentang-kanan h1 {
+  color: #ededed;
+  padding: 18px;
+  font-size: clamp(2rem, 6vw, 4rem);
+  letter-spacing: 1.3px;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+
+.tentang-kanan h1 span {
+  font-family: "cigoradas", sans-serif;
+}
+
+.tentang-kanan p {
+  color: #ededed;
+  letter-spacing: 1.3px;
+}
+
+.tentang-kanan p .brand {
+  font-family: "Montserrat-SemiBold", sans-serif;
+}
+
+p .cigor,
+p .a,
+p .das {
+  font-family: "Montserrat-Semibold", sans-serif;
+}
+/* Akhir Tentang */
+
+/* Galeri */
+.content-galeri h1 {
+  font-size: 48px;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(90deg, #ffb15f 0%, #e53e2c 100%);
+}
+/* Akhir Galeri */
+
+/* Kemasan */
+.content-kemasan h2 {
+  color: #e53e2c;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+
+.content-kemasan p {
+  color: #e53e2c;
+  line-height: 29px;
+  font-family: "Montserrat-SemiBold", sans-serif;
+}
+
+.content-kemasan ul {
+  font-size: 20px;
+  color: #e53e2c;
+  font-family: "Montserrat-Medium", sans-serif;
+}
+
+.content-kemasan .thumbnail {
+  width: 600px;
+}
+
+.image-hover-container {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.image-hover-container:hover {
+  transform: scale(1.02);
+}
+
+.image-hover-container img {
+  transition: opacity 0.5s ease-in-out;
+  display: block;
+}
+
+.img-back {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  opacity: 0;
+}
+
+.image-hover-container:hover .img-front {
+  opacity: 0;
+}
+
+.image-hover-container:hover .img-back {
+  opacity: 1;
+}
+/* Akhir Kemasan */
+
+/* Promo */
+.content-promo .poster {
+  width: 350px;
+}
+
+.content-promo .container {
+  margin-left: 140px;
+}
+
+.container .kartu {
+  width: 350px;
+  height: 570px;
+  background: #ededed;
+}
+
+.kartu h5 {
+  color: #e53e2c;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none;
+  border-color: #e53e2c;
+}
+
+.btn-outline-danger:hover {
+  background-color: #e53e2c;
+  color: white;
+}
+/* Akhir Promo */
+
+/* Kontak */
+.section-kontak {
+  min-height: 70vh;
+}
+
+.kontak-kiri h1 {
+  color: #e53e2c;
+  font-size: 64px;
+  font-family: "Montserrat-SemiBold", sans-serif;
+}
+
+.kontak-kiri p {
+  width: 90%;
+  color: #e53e2c;
+  font-size: 24px;
+  font-family: "Montserrat-Medium", sans-serif;
+}
+
+.icon-sosmed {
+  font-size: 3rem;
+  color: #e53e2c;
+  transition: 0.3s ease;
+}
+
+.icon-sosmed:hover {
+  color: #e53e2c;
+  transform: translateY(-5px);
+}
+
+.kontak-kanan h3 {
+  color: #ffb15f;
+  font-size: 36px;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+
+.kontak-kanan .form-control {
+  background-color: #ededed;
+  font-family: "Montserrat-Regular", sans-serif;
+}
+
+.kontak-kanan .form-control:focus {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+  background-color: #fff;
+}
+
+.kontak-kanan .btn {
+  color: #ededed;
+  background-color: #ffb15f;
+}
+
+.kontak-kanan .btn:hover {
+  transform: scale(1.02);
+}
+/* Akhir Kontak */
+
+/* Footer */
+.content-footer {
+  background-color: #ffb15f;
+  border-top: 3px solid #e53e2c;
+}
+
+.content-footer p {
+  color: #e53e2c;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+/* Akhir Footer */
+
+/* Responsive */
+
+/* Mobile */
+@media screen and (max-width: 576px) {
+  /* Beranda */
+  .hero-title {
+    margin-top: 50px;
+    font-size: 90px;
+  }
+
+  .tombol-pesan {
+    display: flex;
+    justify-content: center;
+  }
+
+  .hero-img-box img {
+    margin-left: 10px;
+    width: 90%;
+  }
+
+  /* Tentang */
+  .tentang-kiri {
+    border-radius: 24px 24px 0 0;
+  }
+
+  .tentang-kanan {
+    border-radius: 0 0 24px 24px;
+  }
+
+  .tentang-kanan h1 {
+    margin-top: -10px;
+    padding: 8px;
+  }
+
+  /* Galeri */
+  .content-galeri h1 {
+    font-size: 36px;
+  }
+
+  /* Kemasan */
+  .thumbnail {
+    width: 400px !important;
+  }
+
+  .list-unstyled {
+    font-size: 16px !important;
+  }
+
+  .img-back {
+    top: 80px;
+  }
+
+  /* Promo */
+  .content-promo .container {
+    margin-left: 24px;
+  }
+
+  /* Kontak */
+  .kontak-kiri h1 {
+    font-size: 46px;
+  }
+
+  .kontak-kiri p {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: space-around;
+  }
+}
+/* Akhir Responsive */
